@@ -1,0 +1,54 @@
+{
+    "geode": "5.7.1",
+    "gd": {
+        "win": "2.2081",
+        "android": "2.2081",
+        "mac": "2.2081",
+        "ios": "2.2081"
+    },
+    "id": "zand1ks.menu_stats_display",
+    "name": "Menu Stats Display",
+    "version": "1.0.0",
+    "developer": "zand1ks",
+    "description": "Displays <cy>selected player stats</c> on the <cg>Main Menu layer</c>! You can customize which stats to show in the <cl>mod settings</c>.",
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    },
+    "settings": {
+        "show-stars": {
+            "name": "Show Stars",
+            "type": "bool",
+            "default": true
+        },
+        "show-moons": {
+            "name": "Show Moons",
+            "type": "bool",
+            "default": true
+        },
+        "show-secret-coins": {
+            "name": "Show Secret Coins",
+            "type": "bool",
+            "default": true
+        },
+        "show-user-coins": {
+            "name": "Show User Coins",
+            "type": "bool",
+            "default": true
+        },
+        "show-orbs": {
+            "name": "Show Mana Orbs",
+            "type": "bool",
+            "default": true
+        },
+        "show-diamonds": {
+            "name": "Show Diamonds",
+            "type": "bool",
+            "default": true
+        },
+        "show-shards": {
+            "name": "Show Diamond Shards",
+            "type": "bool",
+            "default": true
+        }
+    }
+}
