@@ -1,7 +1,3 @@
-# Menu Stats Display
-
-Its a simple Geometry Dash mod that displays your stats on the **Main Menu layer**.
-
 <div align="center">
   <img src="logo.png" width="128" height="128" alt="Menu Stats Display Logo">
   <h1>Menu Stats Display</h1>
@@ -9,6 +5,9 @@ Its a simple Geometry Dash mod that displays your stats on the **Main Menu layer
 </div>
 
 ---
+# Menu Stats Display
+
+Its a simple Geometry Dash mod that displays your stats on the **Main Menu layer**.
 
 ## ⚙️ Configuration
 
