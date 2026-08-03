@@ -5,7 +5,3 @@
 </div>
 
 ---
-
-## ⚙️ Configuration
-
-Open the mod settings in-game via the **Geode Menu** to toggle specific stats on or off.
