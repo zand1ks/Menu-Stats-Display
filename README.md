@@ -3,5 +3,3 @@
   <h1>Menu Stats Display</h1>
   <p>A simple Geometry Dash mod that displays your player stats directly on the Main Menu layer.</p>
 </div>
-
----
